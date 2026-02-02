@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/edtech}
+    username: ${SPRING_DATASOURCE_USERNAME:edtech}
+    password: ${SPRING_DATASOURCE_PASSWORD:edtech}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+edtech:
+  ai-service-url: http://ai:8000

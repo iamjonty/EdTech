@@ -1,0 +1,27 @@
+:root{
+	--accent:#2b6ef6;
+	--muted:#666;
+}
+*{box-sizing:border-box}
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.site-header .container{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px}
+.logo{font-weight:700;color:var(--accent)}
+.site-header nav a{margin-left:16px;color:var(--muted);text-decoration:none}
+.site-header nav a.btn{background:var(--accent);color:#fff;padding:6px 10px;border-radius:6px}
+
+.home-container{max-width:1000px;margin:24px auto;padding:0 16px}
+.hero{padding:32px 0}
+.hero h1{margin:0 0 8px}
+.hero p{color:var(--muted)}
+
+.courses h2{margin-top:24px}
+.course-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.course-card{border:1px solid #eee;padding:12px;border-radius:8px;background:#fff}
+.course-card h3{margin:0 0 8px}
+.course-card p{margin:0 0 12px;color:var(--muted)}
+.course-card .actions{display:flex;gap:8px}
+.course-card button{padding:6px 10px;border:1px solid #ddd;background:#f8f8f8;border-radius:6px}
+.course-card button.secondary{background:transparent}
+
